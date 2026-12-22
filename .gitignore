@@ -1,4 +1,4 @@
-# Only source files and the fixed protocol belong in this checkout.
+# Only publish source, the fixed protocol and reviewed benchmark tables.
 /*
 !/.gitignore
 !/.gitattributes
@@ -6,6 +6,15 @@
 !/code/
 !/46版六例验证/
 !/分岔形状响应/
+!/results/
+
+/results/*
+!/results/README.md
+!/results/summary.csv
+!/results/per_case.csv
+!/results/phase_means.csv
+!/results/verify.py
+!/results/phase_errors.svg
 
 /code/**
 !/code/README.md

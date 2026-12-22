@@ -1,0 +1,10 @@
+model,train_n,cohort,spatial_sampling,cases,vector_pct,post_peak_vector_pct,speed_pct
+WillisFlow,46,development,sampled_4096,6,22.2916,26.3016,15.7990
+B1,26,public_test,native_grid,6,23.5259,28.3165,16.5887
+B1,26,truncated_test,native_grid,9,25.9414,29.4233,19.0525
+B1,52,public_test,native_grid,6,22.4267,27.1789,15.8109
+B1,52,truncated_test,native_grid,9,24.2435,27.7407,17.8558
+E2,26,public_test,native_grid,6,22.7367,27.5303,16.1377
+E2,26,truncated_test,native_grid,9,24.6537,28.0074,18.2193
+E2,52,public_test,native_grid,6,21.7678,26.3431,15.6266
+E2,52,truncated_test,native_grid,9,23.1413,26.5559,17.1608

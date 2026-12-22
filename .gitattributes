@@ -3,5 +3,7 @@
 *.md -text diff
 *.txt -text diff
 *.json -text diff
+/results/*.csv text eol=lf
+/results/*.svg text eol=lf
 .gitignore text eol=lf
 .gitattributes text eol=lf
