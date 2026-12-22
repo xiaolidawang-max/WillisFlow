@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-22T22:44:19+0800",
+  "lock": {
+    "protocol": "c2708bc00794dc1421698907dd16e4977e9650a71f859fb39f838ad8397e7663",
+    "source": "5db71e6647cb07ec792237f356d33c8453d637f3149d4df66276a3a9e4f35d40",
+    "weights": {
+      "cycle_400.pt": "406e198690c2607e5a0d6bfe557f773ba1f92fa6da2e347b51c45547f5d7fe5f",
+      "cycle_1600.pt": "a2b6ba4035690560f2c9d55afa8da88533f6fecea66c0cf67f4d6bdcc0f6218d",
+      "rotor.pt": "00f122a7089491132d60fb921cbd758ab2ae10cec566243b896618e9449bf56d"
+    },
+    "groups": [
+      "CT015",
+      "CT027",
+      "CT029",
+      "CT040",
+      "CT064",
+      "IS0017"
+    ]
+  }
+}

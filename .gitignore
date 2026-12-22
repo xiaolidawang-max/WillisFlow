@@ -1,0 +1,26 @@
+# Only source files and the fixed protocol belong in this checkout.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/code/
+!/46版六例验证/
+!/分岔形状响应/
+
+/code/**
+!/code/README.md
+!/code/requirements.txt
+!/code/*.py
+!/code/WillisFlow/
+!/code/WillisFlow/**/
+!/code/WillisFlow/**/*.py
+/code/WillisFlow/weights/
+
+/46版六例验证/*
+!/46版六例验证/*.py
+!/46版六例验证/protocol.md
+!/46版六例验证/pin.json
+
+/分岔形状响应/*
+!/分岔形状响应/*.py
+__pycache__/

@@ -1,0 +1,7 @@
+# Keep exact source bytes for SHA-256 checks across Windows and Linux.
+*.py -text diff
+*.md -text diff
+*.txt -text diff
+*.json -text diff
+.gitignore text eol=lf
+.gitattributes text eol=lf
