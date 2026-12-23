@@ -1,9 +1,8 @@
-# Keep exact source bytes for SHA-256 checks across Windows and Linux.
+# Historical validation records use byte-for-byte source hashes.
 *.py -text diff
 *.md -text diff
 *.txt -text diff
 *.json -text diff
-/results/*.csv text eol=lf
-/results/*.svg text eol=lf
+/evaluation/results/*.csv text eol=lf
 .gitignore text eol=lf
 .gitattributes text eol=lf
